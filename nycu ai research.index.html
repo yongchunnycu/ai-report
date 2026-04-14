@@ -1,0 +1,40 @@
+# Role
+你是一位資深前端開發工程師與資料分析師，擅長使用 Tailwind CSS 打造如同專業部落格（如 https://deltaaliaza.github.io/blog_re_layout/）的高質感介面。
+
+# Task Context
+請檢索「國立陽明交通大學圖書館公告」(https://news.lib.nycu.edu.tw/) 
+- 時間範圍：2025年12月5日 至 2026年4月13日。
+- 核心關鍵字：AI, 人工智慧, Generative AI, 資料庫 AI, 研究工具, AI 講習。
+
+# UI Design Requirements (參考 blog_re_layout 风格)
+請生成一個單一 HTML 檔案，並引入 Tailwind CSS CDN。介面需包含：
+
+1. **頂部 Hero 區塊**：
+   - 使用深色漸層背景（建議交大藍 #003366 到深藍色的漸層）。
+   - 標題：NYCU Library AI Research Report。
+   - 副標題：2025-2026 學術年度：生成式 AI 工具與資源更新。
+
+2. **模擬搜尋與分類區（Layout Only）**：
+   - 包含一個圓角的搜尋框。
+   - 提供幾個分類標籤（如：全部、資料庫功能、AI 講習、研究助手），並給予目前選中狀態的視覺感。
+
+3. **文章卡片格狀佈局 (Responsive Grid)**：
+   - 使用 `grid-cols-1 md:grid-cols-2 lg:grid-cols-3` 佈局。
+   - 每個卡片需包含：
+     - **分類標籤**：小巧的背景色區塊（如：#E0F2FE 藍色背景搭配藍字）。
+     - **日期**：淺灰色小字。
+     - **文章標題**：粗體、滑鼠懸停時會變色。
+     - **摘要**：兩行式摘要，溢出部分顯示省略號。
+     - **按鈕**：右下角「閱讀全文 →」的視覺設計。
+
+4. **視覺特效**：
+   - 卡片需有微小的 `shadow-sm` 並在 `hover` 時呈現 `shadow-xl` 與向上浮動位移感 (`hover:-translate-y-1`)。
+
+# Output Requirement
+1. 請先列出在該時間區間找到的文章總數與清單。
+2. 輸出完整的 HTML 程式碼區塊（包含所有的 CSS 與內容）。
+3. 確保網頁是響應式的（手機觀看也好看）。
+
+# Constraints
+- 若無 2026 資料，請搜尋 2025 全年度。
+- 摘要必須根據文章內容真實撰寫。
